@@ -1,0 +1,367 @@
+#EXTM3U
+#EXTINF:-1 group-title="CCTV Jogja",Simpang APMD (PTZ)
+https://cctvjss.jogjakota.go.id/atcs/ATCS_apmd.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Jlagran (PTZ)
+https://cctvjss.jogjakota.go.id/atcs/ATCS_jlagran.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Gondomanan (PTZ)
+https://cctvjss.jogjakota.go.id/atcs/ATCS_gondomanan.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Jokteng Kulon (PTZ)
+https://cctvjss.jogjakota.go.id/atcs/ATCS_joktengkulon.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Jokteng Wetan
+https://cctvjss.jogjakota.go.id/atcs/ATCS_joktengwetan.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang KM Nol (PTZ)
+https://cctvjss.jogjakota.go.id/atcs/ATCS_kmnol.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang PKU Muh. (PTZ)
+https://cctvjss.jogjakota.go.id/atcs/ATCS_pkumuh.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Sentul (PTZ)
+https://cctvjss.jogjakota.go.id/atcs/ATCS_sentul.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Serangan (PTZ)
+https://cctvjss.jogjakota.go.id/atcs/ATCS_serangan.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang SGM (PTZ)
+https://cctvjss.jogjakota.go.id/atcs/ATCS_simpangsgm.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Tungkak (PTZ)
+https://cctvjss.jogjakota.go.id/atcs/ATCS_tungkak.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Tunjung (PTZ)
+https://cctvjss.jogjakota.go.id/atcs/ATCS_tunjung.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang UKDW (PTZ)
+https://cctvjss.jogjakota.go.id/atcs/ATCS_ukdw.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Wirobrajan (PTZ)
+https://cctvjss.jogjakota.go.id/atcs/ATCS_wirobrajan.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Sungai Gajah Wong 2
+https://cctvjss.jogjakota.go.id/bpbd/BPBD_gajahwong2.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Sungai Winongo
+https://cctvjss.jogjakota.go.id/bpbd/BPBD_kaliwinongo.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Sungai Ngentak
+https://cctvjss.jogjakota.go.id/bpbd/BPBD_ngentak.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Malioboro_Selatan_Teteg
+https://cctvjss.jogjakota.go.id/malioboro/Malioboro_1_Selatan_Teteg.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Malioboro_Depan_Toko_Subur
+https://cctvjss.jogjakota.go.id/malioboro/Malioboro_2_Depan_Toko_Subur.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Malioboro_Depan_Dispar
+https://cctvjss.jogjakota.go.id/malioboro/Malioboro_3_Depan_Dispar.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Malioboro_Depan_DPRD
+https://cctvjss.jogjakota.go.id/malioboro/Malioboro_4_Depan_DPRD.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Malioboro_Perwakilan
+https://cctvjss.jogjakota.go.id/malioboro/Malioboro_5_Perwakilan.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Malioboro_Mall_Utara
+https://cctvjss.jogjakota.go.id/malioboro/Malioboro_6_Mall_Utara.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Malioboro_Mall_Selatan
+https://cctvjss.jogjakota.go.id/malioboro/Malioboro_7_Mall_Selatan.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Malioboro_Pasar_Beringharjo
+https://cctvjss.jogjakota.go.id/malioboro/Malioboro_30_Pasar_Beringharjo.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang UST (PTZ)
+https://cctvjss.jogjakota.go.id/atcs/ATCS_UST.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Glagahsari
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Glagahsari.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Ibu Ruswo (PTZ)
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Ibu_Ruswo.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang BPK (PTZ)
+https://cctvjss.jogjakota.go.id/atcs/ATCS_bpk.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Malioboro_Terang_Bulan
+https://cctvjss.jogjakota.go.id/malioboro/Malioboro_11_Terang_Bulan.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Malioboro_Ramayana
+https://cctvjss.jogjakota.go.id/malioboro/Malioboro_12_Ramayana.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Malioboro_Gunungmas
+https://cctvjss.jogjakota.go.id/malioboro/Malioboro_13_Gunungmas.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Jogokariyan V. Selatan
+https://cctvjss.jogjakota.go.id/atcs/ATCS_jogokaryan.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang APPI - JL.Mentri Supeno
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Lampu_Merah_JlMentriSupeno.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Kiai Mojo 1 (Barat)
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Lampu_Merah_KyaiMojo.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Kiai Mojo 2 (Timur)
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Lampu_Merah_KyaiMojo2.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Pingit 1 - Jl.Tentara Pelajar
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Lampu_Merah_Pingit1.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Pingit 2 - Jl. Tentara Pelajar
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Lampu_Merah_Pingit2.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Pingit 3 - Jl. Tentara Pelajar
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Lampu_Merah_Pingit3.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Gambiran 1 - Jl.Veteran
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Lampu_Merah_Gambiran1.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Gambiran 2 - Jl.Veteran
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Lampu_Merah_Gambiran2.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang APPI 2 - Jl.Mentri Supeno
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Lampu_Merah_JlMentriSupeno2.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Karang Tunggal (S3 Jl. Kol.Sugiyono - Jl. Sisingamangaraja) 1
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Lampu_Merah_SopMerah1.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Karang Tunggal (S3 Jl. Kol.Sugiyono - Jl. Sisingamangaraja) 2
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Lampu_Merah_SopMerah2.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Jokteng Wetan - Jl. Parangtritis (PTZ)
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Lampu_Merah_JoktengWetan.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Pasar Gading 1 (Timur)
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Lampu_Merah_PasarGading1.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Pasar Gading 2 (Barat)
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Lampu_Merah_PasarGading2.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Sugeng Jeroni (Bugisan) 1
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Lampu_Merah_SugengJeroni1.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Sugeng Jeroni (Bugisan) 2
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Lampu_Merah_SugengJeroni2.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Parkiran Ngabean
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Parkiran_Ngabean.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Pingit 4 - Jl. Tentara Pelajar
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Lampu_Merah_Pingit4.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Mirota (PTZ)
+https://cctvjss.jogjakota.go.id/atcs/ATCS_mirota.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Taman Sari (PTZ)
+https://cctvjss.jogjakota.go.id/atcs/ATCS_tamansari.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",RTHP Semaki  1
+https://cctvjss.jogjakota.go.id/rthp/rthp_semaki_1.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",RTHP Semaki 2
+https://cctvjss.jogjakota.go.id/rthp/rthp_semaki_2.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",RTHP Brontokusuman (blkg Kel) 2
+https://cctvjss.jogjakota.go.id/rthp/rthp_brontokusuman_blkgKel_2.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",RTHP Segoro Amarto Tegalrejo 2
+https://cctvjss.jogjakota.go.id/rthp/rthp_segoro_amarto_tegalrejo_2.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",RTHP Pakudaya Pakuncen 1
+https://cctvjss.jogjakota.go.id/rthp/rthp_pakudaya_pakuncen_1.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",RTHP Pakudaya Pakuncen 2
+https://cctvjss.jogjakota.go.id/rthp/rthp_pakudaya_pakuncen_2.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Amongrogo View Timur
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_Amongrogo_View_Timur.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Demangan View Utara
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_Demangan_View_Utara.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Demangan View Selatan
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_Demangan_View_Selatan.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Demangan View Timur
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_Demangan_View_Timur.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang DeBritto View Utara
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_DeBritto_View_Utara.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Terban View Utara
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_Terban_View_Utara.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Rejowinangun View Timur
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_Rejowinangun_View_Timur.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Balaikota View Timur
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_Balaikota_View_Utara.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Balaikota View Utara-Barat
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_Balaikota_View_Timur.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Malioboro_Simpang_Reksobayan
+https://cctvjss.jogjakota.go.id/malioboro/Malioboro_24_Simpang_Reksobayan.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Terban View Timur
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_Terban_View_Timur.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Terban View Barat
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_Terban_View_Barat.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Pasar Demangan View Selatan
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Pasar_Demangan_View_Selatan.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Galeria (PTZ)
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_Galeria_TimurSelatan.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Nol Km. - Utara
+https://cctvjss.jogjakota.go.id/malioboro/NolKm_Utara.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Nol Km. - Timur
+https://cctvjss.jogjakota.go.id/malioboro/NolKm_Timur.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Nol Km. - Gd. Agung
+https://cctvjss.jogjakota.go.id/malioboro/NolKm_GdAgung.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Gramedia (PTZ)
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Gramedia_2.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Jati Kencana (PTZ)
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_JatiKencana.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Borobudur Plaza
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_Borobudur_Plaza.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Tugu (PTZ)
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_Tugu.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Bausasran (PTZ)
+https://cctvjss.jogjakota.go.id/atcs/ATCS_S4_Bausasran.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Pingit 5 (PTZ)
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Lampu_Merah_Pingit5.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Gerbang Masuk Utara V. Timur (Luar)
+https://cctvjss.jogjakota.go.id/balaikota/Balaikota_Gerbang_Masuk_Utara_View_Timur-Luar.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Gerbang Timur PKK V. Utara (Luar)
+https://cctvjss.jogjakota.go.id/balaikota/Balaikota_Gerbang_Timur_PKK_View_Utara-Luar.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Gerbang Timur PKK V. Selatan (Luar)
+https://cctvjss.jogjakota.go.id/balaikota/Balaikota_Gerbang_Timur_PKK_View_Selatan-Luar.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Malioboro_Utara_Inna_Malioboro
+https://cctvjss.jogjakota.go.id/malioboro/Malioboro_21_Utara_Inna_Malioboro.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Balaikota (PTZ)
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_Balaikota_PTZ.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Mandala Krida (PTZ)
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_Mandala_Krida_PTZ.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Basen
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_Basen.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Melia Purosani (PTZ)
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_Melia_Purosani.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Patangpuluhan (PTZ)
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_Patangpuluhan.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Atmosukarto (PTZ)
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_Atmosukarto.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Gondomanan View Selatan
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_Gondomanan_View_Selatan.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Pasar Telo View Selatan
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_Pasar_Telo_View_Selatan.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Pasar Telo View Utara
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_Pasar_Telo_View_Utara.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Utara Jl. Gowongan Lor
+https://cctvjss.jogjakota.go.id/margo-utomo/Gowongan-Lor.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Optic Tugu
+https://cctvjss.jogjakota.go.id/margo-utomo/Optic-Tugu.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Selatan Olive
+https://cctvjss.jogjakota.go.id/margo-utomo/Selatan-Olive.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Selatan Tugu
+https://cctvjss.jogjakota.go.id/margo-utomo/Toko-Cat-Wahyu.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Wijaya Baru Travel
+https://cctvjss.jogjakota.go.id/margo-utomo/Wijaya-Baru-Travel.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Utara Teteg
+https://cctvjss.jogjakota.go.id/margo-utomo/Wisma-Ratih.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Jl. Nyoman Oka (Gereja Kotabaru)
+https://cctvjss.jogjakota.go.id/kotabaru/Jl-Nyoman-Oka.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Jl. Sajiono (Roemi)
+https://cctvjss.jogjakota.go.id/kotabaru/Jl-Sajiono.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Jl. Yos Sudarso (Mie Gacoan)
+https://cctvjss.jogjakota.go.id/kotabaru/ANPR-Jl-Yos-Sudarso.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Jl. Wardhani (Selatan-Timur SMPN 5)
+https://cctvjss.jogjakota.go.id/kotabaru/ANPR-Jl-Wardhani.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Jl. Ahmad Jazuli (Apotek K24)
+https://cctvjss.jogjakota.go.id/kotabaru/ANPR-Jl-Ahmad-Jazuli.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Jl. F.M. Noto (Gardu ANIEM)
+https://cctvjss.jogjakota.go.id/kotabaru/ANPR-Jl-FM-Noto-Gardu-Aniem.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Jl. Juadi (Pojok Utara-Barat Telkom)
+https://cctvjss.jogjakota.go.id/kotabaru/Jl-Juadi.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Jl. F.M. Noto (McDonalds)
+https://cctvjss.jogjakota.go.id/kotabaru/ANPR-Jl-FM-Noto-McDonalds.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",KemMJ-Timur Kemantren
+https://cctvjss.jogjakota.go.id/kecamatan/KemMJ-TimurKemantren.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",KemMJ-Pendopo Kemantren
+https://cctvjss.jogjakota.go.id/kecamatan/KemMJ-PendopoKemantren.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",KemMJ-Jalan Selatan Kemantren
+https://cctvjss.jogjakota.go.id/kecamatan/KemMJ-JalanSelatanKemantren.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Wirosaban View Selatan
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_Wirosaban_View_Selatan.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Wirosaban View Utara
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_Wirosaban_View_Utara.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Wirosaban View Barat
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_Wirosaban_View_Barat.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Wirosaban View Timur
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_Wirosaban_View_Timur.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Jogokariyan V. Utara
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_Jogokariyan_View_Utara.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",RTHP Gajah Wong Edu Park 3
+https://cctvjss.jogjakota.go.id/rthp/rthp_gajahwong_edupark_3.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",RTHP Gajah Wong Edu Park 2
+https://cctvjss.jogjakota.go.id/rthp/rthp_gajahwong_edupark_2.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",RTHP Gajah Wong Edu Park 1
+https://cctvjss.jogjakota.go.id/rthp/rthp_gajahwong_edupark_1.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Tegalgendu V. Selatan
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_Tegalgendu.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Letjen Suprapto-KS. Tubun V. Selatan
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_Letjen_Suprapto_KS_Tubun_View_Selatan.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Letjen Suprapto-KS. Tubun V. Utara
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_Letjen_Suprapto_KS_Tubun_View_Utara.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Glagahsari (PTZ)
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Glagahsari_PTZ.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Gramedia V. Utara-Timur
+https://cctvjss.jogjakota.go.id/atcs/ATCS_gramedia.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Jl. Mas Suharto V. Selatan (Depan LASERCOM)
+https://cctvjss.jogjakota.go.id/tps-liar/S3_Jl_Mas Suharto-Jl_Tegalpanggung.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Jl. Mas Suharto V. Utara (Barat Sari Wangi Parfum)
+https://cctvjss.jogjakota.go.id/tps-liar/S3_Jl_Mas Suharto-Jl_Tukangan.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",RTHP Jopraban 3
+https://cctvjss.jogjakota.go.id/rthp/rthp_jopraban_3.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",RTHP Jopraban 2
+https://cctvjss.jogjakota.go.id/rthp/rthp_jopraban_2.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",RTHP Jopraban 1
+https://cctvjss.jogjakota.go.id/rthp/rthp_jopraban_1.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",RTHP Bumen
+https://cctvjss.jogjakota.go.id/rthp/rthp_bumen.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Depan DPRD V. Utara
+https://cctvjss.jogjakota.go.id/dprd-kota/depan-dprd-v-utara.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Depan DPRD V. Selatan
+https://cctvjss.jogjakota.go.id/dprd-kota/depan-dprd-v-selatan.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Depan DPRD Pos Security
+https://cctvjss.jogjakota.go.id/dprd-kota/depan-dprd-pos-security.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Pasar Telo (PTZ)
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Pasar_Telo_PTZ.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Gramedia V. Timur
+https://cctvjss.jogjakota.go.id/kotabaru/ANPR-Simpang-Gramedia-V-Timur_Ex-Jl-Prau.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Mantrigawen (PTZ)
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Mantrigawen_PTZ.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Utara-Timur Gardena (Jl. Urip Sumoharjo) V. Timur
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Utara-Timur_Gardena_Jl_Urip Sumoharjo_V_Timur.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Mirota V. Barat (FIX)
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_Mirota_View_Barat.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Jogja",Simpang Jati Kencana V. Barat
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Simpang_JatiKencana_Fix.stream/playlist.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",Simpang Lima Bejen View Timur Selatan
+https://stream.bantulkab.go.id/memfs/0628dbb6-e7f0-4b07-afae-171693e8520a.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",P4an Gose Timur Utara
+https://stream.bantulkab.go.id/memfs/0ab0421e-9bcd-4cea-8022-aef0d92e784f.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",Timur Stadion Sultan Agung View Barat
+https://stream.bantulkab.go.id/memfs/0ea9cc1a-743a-4cfe-b7ff-496917206924.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",Tangga Makam Pajimatan Imogiri 01
+https://stream.bantulkab.go.id/memfs/20870ab0-03fa-49f3-b499-382acc94a676.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",Tanjakan Cinomati
+https://stream.bantulkab.go.id/memfs/26db46a5-6347-4c2e-9c2e-be99e5a4eb09.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",DEPAN PASAR BANTUL
+https://stream.bantulkab.go.id/memfs/2acc430a-a201-43a4-bc2c-a98eef05f786.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",Bundaran Srandakan
+https://stream.bantulkab.go.id/memfs/3685768a-94ea-4ac4-aef1-1a91dd1a3c1e.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",Simpang Korpri View Barat
+https://stream.bantulkab.go.id/memfs/38fe6b1c-2563-4c03-bc81-6737c9e4b48c.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",MAKAM KOTAGEDHE DEPAN BANGSAL DUDO
+https://stream.bantulkab.go.id/memfs/39144c71-b7e0-42f9-8362-a33c669ee3f1.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",Simpang Palbapang View Utara
+https://stream.bantulkab.go.id/memfs/3bc1bd0b-7861-4a83-b135-d3c23d4b3794.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",Depan Gerbang Barat Pemda II Manding View Utara
+https://stream.bantulkab.go.id/memfs/488d8a30-d485-4532-90be-dbd5655f2b24.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",LAPANGAN PASEBAN BANTUL
+https://stream.bantulkab.go.id/memfs/4a6651bb-759c-454a-816a-791beee22af8.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",Simpang Jejeran View Selatan
+https://stream.bantulkab.go.id/memfs/5b08c057-2b07-4b17-a49e-40d1f58cc3b7.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",Simpang Paseban View Barat
+https://stream.bantulkab.go.id/memfs/5de5699b-0227-44d8-99a4-bb513f8c2dbc.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",P4AN Gose Barat Daya
+https://stream.bantulkab.go.id/memfs/6dffc8de-cd16-4caa-a161-1fed712ea8f8.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",Simpang Lima Bejen View Barat
+https://stream.bantulkab.go.id/memfs/6f2e19d8-0269-4c9d-a9e6-60ebdb285900.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",Masjid Pajimatan Imogiri
+https://stream.bantulkab.go.id/memfs/703d77ac-dbd0-47d9-9cec-ea9700e1287a.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",P4AN GOSE Timur Selatan
+https://stream.bantulkab.go.id/memfs/758afeb5-8281-4053-ba95-5c12d41ef3a1.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",Bendung Niten
+https://stream.bantulkab.go.id/memfs/803b3df5-f009-4b2a-8984-be6618cf9f54.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",Simpang Klodran View Barat
+https://stream.bantulkab.go.id/memfs/918ae1a2-4073-450c-9742-202f70cac18a.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",Timur Stadion Sultan Agung View Timur
+https://stream.bantulkab.go.id/memfs/959e2ea1-9f3e-4263-8063-5be53f605429.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",Terminal Makam Pajimatan Imogiri 02
+https://stream.bantulkab.go.id/memfs/96cf71a7-c6d6-4634-acf3-43dbc47ce84e.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",Bendung Klegen
+https://stream.bantulkab.go.id/memfs/a293d997-0258-4317-ac84-0b1bc4abf14c.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",Ruang Bermain Masjid Agung-04
+https://stream.bantulkab.go.id/memfs/ac18010c-1051-4749-af35-03c3d18e0d5f.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",Ruang Bermain Masjid Agung-02
+https://stream.bantulkab.go.id/memfs/b3ac084f-c75c-45d4-a093-717e997cc478.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",Simpang Palbapang View Timur
+https://stream.bantulkab.go.id/memfs/b617651b-1e25-410f-bc2b-2ae0a451d4f4.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",Stadion Sultan Agung Pintu Masuk 
+https://stream.bantulkab.go.id/memfs/b7497d14-7eb8-4f17-97b5-efe710616c2c.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",Simpang Jejeran View Utara
+https://stream.bantulkab.go.id/memfs/b9a3b5ad-9404-43db-a91a-f369eeef511a.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",Depan Gerbang Barat Pemda II Manding View Selatan
+https://stream.bantulkab.go.id/memfs/bd7c1728-f86f-4a7b-b759-82c7320f5040.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",Simpang Paseban View Utara
+https://stream.bantulkab.go.id/memfs/c7bf64d5-9248-4cba-a944-c6ec425674d0.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",Simpang Palbapang View Barat
+https://stream.bantulkab.go.id/memfs/d1123bc9-ea65-4d4a-86be-c123ad7b485b.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",Ruang Bermain Masjid Agung-03
+https://stream.bantulkab.go.id/memfs/d1bd78e1-0a23-4d08-a47f-84f9e1fae9ca.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",Tangga Makam Pajimatan Imogiri 02
+https://stream.bantulkab.go.id/memfs/d1c5cf69-703a-4db0-8bf1-bed3a6f144b2.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",Simpang Paseban View Selatan
+https://stream.bantulkab.go.id/memfs/d2728a49-8a62-4d02-903a-6467727853b5.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",MAKAM KOTAGEDHE HALAMAN SELATAN MASJID
+https://stream.bantulkab.go.id/memfs/d3b48e44-5438-4d8e-88b1-cbaa094e7a26.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",Simpang Klodran View Selatan
+https://stream.bantulkab.go.id/memfs/d595eb28-2232-4eb5-936a-9508dac6a179.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",Simpang Lima Bejen View Utara
+https://stream.bantulkab.go.id/memfs/ddb035fe-5450-4f43-8cca-a7510f333540.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",makam kotagedhe SENDANG
+https://stream.bantulkab.go.id/memfs/e09992bf-ce95-4fbf-baba-95a79dd722f2.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",Simpang Klodran View Utara
+https://stream.bantulkab.go.id/memfs/e53ccfe9-dc51-4e99-8106-d8aeca971f16.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",Ruang Bermain Masjid Agung-01 Bantul
+https://stream.bantulkab.go.id/memfs/e7cc3b8e-74da-44e6-a6c9-783fe6e9cfd5.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",Simpang Korpri View Selatan
+https://stream.bantulkab.go.id/memfs/f33a4a0f-2746-408e-88ec-55c83b625b78.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",Simpang Palbapang View Selatan
+https://stream.bantulkab.go.id/memfs/f6654a21-2ab2-4a0f-937d-41fcd7ca6d13.m3u8
+#EXTINF:-1 group-title="CCTV Bantul",MAKAM KOTAGEDHE KELURAHAN JAGALAN
+https://stream.bantulkab.go.id/memfs/fabc5c97-17be-4c1b-93a2-fdf5b3bc03e1.m3u8

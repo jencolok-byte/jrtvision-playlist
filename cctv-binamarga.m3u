@@ -1,0 +1,23 @@
+#EXTM3U
+# CCTV Binamarga Jawa Timur (sumber: binamarga.pu.go.id/cctv-non-tol)
+# Dibuat: 2026-12-02. Verifikasi: GET .../index.m3u8?cookieCheck=1 HTTP 200 + #EXTM3U.
+# Catatan: server mediamtx mengarahkan index.m3u8 ke ?cookieCheck=1; player harus follow redirect / pakai URL ini.
+
+#EXTINF:-1 group-title="CCTV Binamarga Jatim",JEMBATAN TELENG - Pacitan
+https://apps.ptbtu.com:8078/hls-proxy/20/index.m3u8?cookieCheck=1
+#EXTINF:-1 group-title="CCTV Binamarga Jatim",JEMBATAN KANGKUNG - Pacitan
+https://apps.ptbtu.com:8078/hls-proxy/21/index.m3u8?cookieCheck=1
+#EXTINF:-1 group-title="CCTV Binamarga Jatim",JEMBATAN NGUJANG - Tulungagung
+https://apps.ptbtu.com:8078/hls-proxy/17/index.m3u8?cookieCheck=1
+#EXTINF:-1 group-title="CCTV Binamarga Jatim",JEMBATAN BANDARNGALIM - Kediri
+https://apps.ptbtu.com:8078/hls-proxy/16/index.m3u8?cookieCheck=1
+#EXTINF:-1 group-title="CCTV Binamarga Jatim",JEMBATAN KALITAKIR - Banyuwangi
+https://apps.ptbtu.com:8078/hls-proxy/31/index.m3u8?cookieCheck=1
+#EXTINF:-1 group-title="CCTV Binamarga Jatim",JEMBATAN JETAK - Bojonegoro
+https://apps.ptbtu.com:8078/hls-proxy/25/index.m3u8?cookieCheck=1
+#EXTINF:-1 group-title="CCTV Binamarga Jatim",JEMBATAN MUNJUNGAN - Trenggalek
+https://apps.ptbtu.com:8078/hls-proxy/39/index.m3u8?cookieCheck=1
+#EXTINF:-1 group-title="CCTV Binamarga Jatim",JEMBATAN WIROLEGI - Jember
+https://apps.ptbtu.com:8078/hls-proxy/40/index.m3u8?cookieCheck=1
+#EXTINF:-1 group-title="CCTV Binamarga Jatim",TRISULA LAMA - Blitar
+https://apps.ptbtu.com:8078/hls-proxy/26/index.m3u8?cookieCheck=1
