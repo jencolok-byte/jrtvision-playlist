@@ -1,51 +1,35 @@
 #EXTM3U
-#EXTINF:-1 group-title="CCTV Tol Pasuruan-Probolinggo",Pasuruan-Probolinggo CAM1
-https://paspro-streaming.co.id/LiveApp/streams/027664306647094286999949.m3u8
-#EXTINF:-1 group-title="CCTV Tol Pasuruan-Probolinggo",Pasuruan-Probolinggo CAM2
-https://paspro-streaming.co.id/LiveApp/streams/127541450610142836446649.m3u8
-#EXTINF:-1 group-title="CCTV Tol Pasuruan-Probolinggo",Pasuruan-Probolinggo CAM3
-https://paspro-streaming.co.id/LiveApp/streams/136246164069906379647553.m3u8
-#EXTINF:-1 group-title="CCTV Tol Pasuruan-Probolinggo",Pasuruan-Probolinggo CAM4
+#EXTINF:-1 group-title="CCTV Tol Pasuruan-Probolinggo",Paspro CAM 4
 https://paspro-streaming.co.id/LiveApp/streams/136963918754694016900693.m3u8
-#EXTINF:-1 group-title="CCTV Tol Pasuruan-Probolinggo",Pasuruan-Probolinggo CAM5
-https://paspro-streaming.co.id/LiveApp/streams/138982752655280577416057.m3u8
-#EXTINF:-1 group-title="CCTV Tol Pasuruan-Probolinggo",Pasuruan-Probolinggo CAM6
-https://paspro-streaming.co.id/LiveApp/streams/165508286173376779404196.m3u8
-#EXTINF:-1 group-title="CCTV Tol Pasuruan-Probolinggo",Pasuruan-Probolinggo CAM7
-https://paspro-streaming.co.id/LiveApp/streams/289329487202780435350069.m3u8
-#EXTINF:-1 group-title="CCTV Tol Pasuruan-Probolinggo",Pasuruan-Probolinggo CAM8
-https://paspro-streaming.co.id/LiveApp/streams/291651989420198822839880.m3u8
-#EXTINF:-1 group-title="CCTV Tol Pasuruan-Probolinggo",Pasuruan-Probolinggo CAM9
+#EXTINF:-1 group-title="CCTV Tol Pasuruan-Probolinggo",Paspro CAM 9
 https://paspro-streaming.co.id/LiveApp/streams/363069434057870095778938.m3u8
-#EXTINF:-1 group-title="CCTV Tol Pasuruan-Probolinggo",Pasuruan-Probolinggo CAM10
-https://paspro-streaming.co.id/LiveApp/streams/369911633632709343267317.m3u8
-#EXTINF:-1 group-title="CCTV Tol Pasuruan-Probolinggo",Pasuruan-Probolinggo CAM11
+#EXTINF:-1 group-title="CCTV Tol Pasuruan-Probolinggo",Paspro CAM 11
 https://paspro-streaming.co.id/LiveApp/streams/375660359233015132536155.m3u8
-#EXTINF:-1 group-title="CCTV Tol Pasuruan-Probolinggo",Pasuruan-Probolinggo CAM12
-https://paspro-streaming.co.id/LiveApp/streams/445611965027008738399060.m3u8
-#EXTINF:-1 group-title="CCTV Tol Pasuruan-Probolinggo",Pasuruan-Probolinggo CAM13
+#EXTINF:-1 group-title="CCTV Tol Pasuruan-Probolinggo",Paspro CAM 13
 https://paspro-streaming.co.id/LiveApp/streams/595747684664619021051867.m3u8
-#EXTINF:-1 group-title="CCTV Tol Pasuruan-Probolinggo",Pasuruan-Probolinggo CAM14
-https://paspro-streaming.co.id/LiveApp/streams/621935014992637255490621.m3u8
-#EXTINF:-1 group-title="CCTV Tol Pasuruan-Probolinggo",Pasuruan-Probolinggo CAM15
-https://paspro-streaming.co.id/LiveApp/streams/647965804800924367765078.m3u8
-#EXTINF:-1 group-title="CCTV Tol Pasuruan-Probolinggo",Pasuruan-Probolinggo CAM16
-https://paspro-streaming.co.id/LiveApp/streams/649541773858342348334288.m3u8
-#EXTINF:-1 group-title="CCTV Tol Pasuruan-Probolinggo",Pasuruan-Probolinggo CAM17
-https://paspro-streaming.co.id/LiveApp/streams/662943616394767421464155.m3u8
-#EXTINF:-1 group-title="CCTV Tol Pasuruan-Probolinggo",Pasuruan-Probolinggo CAM18
-https://paspro-streaming.co.id/LiveApp/streams/672818584293968095947208.m3u8
-#EXTINF:-1 group-title="CCTV Tol Pasuruan-Probolinggo",Pasuruan-Probolinggo CAM19
-https://paspro-streaming.co.id/LiveApp/streams/746000279500806510186399.m3u8
-#EXTINF:-1 group-title="CCTV Tol Pasuruan-Probolinggo",Pasuruan-Probolinggo CAM20
-https://paspro-streaming.co.id/LiveApp/streams/819641448225219155028014.m3u8
-#EXTINF:-1 group-title="CCTV Tol Pasuruan-Probolinggo",Pasuruan-Probolinggo CAM21
+#EXTINF:-1 group-title="CCTV Tol Pasuruan-Probolinggo",Paspro CAM 21
 https://paspro-streaming.co.id/LiveApp/streams/826553711040720756704970.m3u8
-#EXTINF:-1 group-title="CCTV Tol Pasuruan-Probolinggo",Pasuruan-Probolinggo CAM22
-https://paspro-streaming.co.id/LiveApp/streams/864495125690853914623791.m3u8
-#EXTINF:-1 group-title="CCTV Tol Pasuruan-Probolinggo",Pasuruan-Probolinggo CAM23
-https://paspro-streaming.co.id/LiveApp/streams/889668200271021187586189.m3u8
-#EXTINF:-1 group-title="CCTV Tol Pasuruan-Probolinggo",Pasuruan-Probolinggo CAM24
-https://paspro-streaming.co.id/LiveApp/streams/954022855801602338173268.m3u8
-#EXTINF:-1 group-title="CCTV Tol Pasuruan-Probolinggo",Pasuruan-Probolinggo CAM25
-https://paspro-streaming.co.id/LiveApp/streams/977167874427763451746762.m3u8
+#EXTINF:-1 group-title="CCTV Tol Sekitar Pasuruan-Probolinggo",Jasa Marga Ruas 21 - CAM 1
+https://jmlive.jasamarga.com/hls/21/c015e768-04eb-49ab-87ba-d05675425207/index.m3u8
+#EXTINF:-1 group-title="CCTV Tol Sekitar Pasuruan-Probolinggo",Jasa Marga Ruas 21 - CAM 2
+https://jmlive.jasamarga.com/hls/21/33f8ed2f-35df-4e9e-99d4-5655d5826b0c/index.m3u8
+#EXTINF:-1 group-title="CCTV Tol Sekitar Pasuruan-Probolinggo",Jasa Marga Ruas 21 - CAM 3
+https://jmlive.jasamarga.com/hls/21/5c4906de-551a-4b8f-97f4-c1500228d4df/index.m3u8
+#EXTINF:-1 group-title="CCTV Tol Sekitar Pasuruan-Probolinggo",Jasa Marga Ruas 21 - CAM 4
+https://jmlive.jasamarga.com/hls/21/660cb064-1a01-40ae-9ae1-c1d722d38882/index.m3u8
+#EXTINF:-1 group-title="CCTV Tol Sekitar Pasuruan-Probolinggo",Jasa Marga Ruas 21 - CAM 5
+https://jmlive.jasamarga.com/hls/21/c4a044de-09d2-4193-86a1-040c8a458cbb/index.m3u8
+#EXTINF:-1 group-title="CCTV Tol Sekitar Pasuruan-Probolinggo",Jasa Marga Ruas 21 - CAM 6
+https://jmlive.jasamarga.com/hls/21/bvm3jnq/index.m3u8
+#EXTINF:-1 group-title="CCTV Tol Sekitar Pasuruan-Probolinggo",Jasa Marga Ruas 21 - CAM 7
+https://jmlive.jasamarga.com/hls/21/da4b983a-01ec-4e7b-8eda-5d8752b14c8b/index.m3u8
+#EXTINF:-1 group-title="CCTV Tol Sekitar Pasuruan-Probolinggo",Jasa Marga Ruas 21 - CAM 8
+https://jmlive.jasamarga.com/hls/21/fd7d677a-a79c-40aa-b38d-15cafc4e9705/index.m3u8
+#EXTINF:-1 group-title="CCTV Tol Sekitar Pasuruan-Probolinggo",Jasa Marga Ruas 21 - CAM 9
+https://jmlive.jasamarga.com/hls/21/019e6232-b8f9-4c63-af72-efff535c2565/index.m3u8
+#EXTINF:-1 group-title="CCTV Tol Sekitar Pasuruan-Probolinggo",Jasa Marga Ruas 21 - CAM 10
+https://jmlive.jasamarga.com/hls/21/5021bc8c-3f20-412d-9533-088e0930e1ae/index.m3u8
+#EXTINF:-1 group-title="CCTV Tol Sekitar Pasuruan-Probolinggo",Jasa Marga Ruas 43 - CAM 1
+https://jmlive.jasamarga.com/hls/43/f818fc07-4f6c-4627-9086-c52864adc58b/index.m3u8
+#EXTINF:-1 group-title="CCTV Tol Sekitar Pasuruan-Probolinggo",Jasa Marga Ruas 43 - CAM 2
+https://jmlive.jasamarga.com/hls/43/fa1dad5a-1d91-4e3d-9389-25f18149316f/index.m3u8
