@@ -119,8 +119,43 @@ jobs:
               print("Tidak ada stream video aktif ditemukan, file lama dipertahankan.")
               raise SystemExit(0)
 
-          lines = ["#EXTM3U"]
+          # Pertahankan entri manual grup Paspro/Sekitar dari file lama.
+          # Workflow tidak pernah menulis entri paspro-streaming.co.id (host-nya
+          # di-skip di atas karena sertifikat kedaluwarsa), dan entri Sekitar
+          # manual bisa hilang bila kamera sesaat gagal uji segmen pada run ini.
+          # Keduanya dipertahankan apa adanya; URL yang sama tidak ditulis dua kali
+          # dari hasil scrape (diverifikasi dengan preserved_urls di bawah).
+          preserved = []
+          preserved_urls = set()
+          try:
+              old_lines = open("cctv-tol.m3u", encoding="utf-8").read().splitlines()
+              idx = 0
+              while idx < len(old_lines):
+                  if old_lines[idx].startswith("#EXTINF"):
+                      block = [old_lines[idx]]
+                      j = idx + 1
+                      while j < len(old_lines) and old_lines[j].startswith("#EXTVLCOPT"):
+                          block.append(old_lines[j])
+                          j += 1
+                      if j < len(old_lines):
+                          url_line = old_lines[j].strip()
+                          grp = re.search(r'group-title="([^"]+)"', old_lines[idx])
+                          grp = grp.group(1) if grp else ""
+                          if grp in ("CCTV Tol Pasuruan-Probolinggo", "CCTV Tol Sekitar Pasuruan-Probolinggo") and url_line not in preserved_urls:
+                              block.append(old_lines[j])
+                              preserved.extend(block)
+                              preserved_urls.add(url_line)
+                          idx = j + 1
+                          continue
+                  idx += 1
+          except Exception:
+              preserved = []
+              preserved_urls = set()
+
+          lines = ["#EXTM3U"] + preserved
           for i, (group, label, url) in enumerate(active, 1):
+              if url.strip() in preserved_urls:
+                  continue
               clean_label = label.replace(",", " ")
               if clean_label == "CCTV Tol Jatim":
                   clean_label = f"CCTV Tol Jatim #{i}"
