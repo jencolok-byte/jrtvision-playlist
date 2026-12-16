@@ -63,26 +63,6 @@ https://api-cctv.margaharjaya.co.id/hls/aksesjbgarahjomkot/stream.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
 https://cctv.waskitabumiwira.com/LiveApp/streams/847256887139548671784810.m3u8
-#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
-https://pptrlive.co.id/memfs/c89cbb5a-4172-4f4c-bdbd-a103d68e1ab3.m3u8
-#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
-https://pptrlive.co.id/memfs/ca42777e-6629-4dcf-a419-ca3dc4d299ef.m3u8
-#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
-https://pptrlive.co.id/memfs/6db8b404-624c-4041-9888-3dadf85b4f51.m3u8
-#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
-https://pptrlive.co.id/memfs/f7cce244-a03c-446d-89a4-07a5b0ae1719.m3u8
-#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
-https://pptrlive.co.id/memfs/77910c57-b849-4057-81d7-f0603bd56e37.m3u8
 #EXTINF:-1 group-title="CCTV Tol Jawa Timur",Simpang Susun Waru - Bandara Juanda
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
