@@ -18,7 +18,7 @@ jobs:
       - name: Ambil dan verifikasi segmen video CCTV aktif
         run: |
           python3 - << 'EOF'
-          import re, json, ssl, urllib.request, urllib.parse
+          import re, json, ssl, time, urllib.request, urllib.parse
           from concurrent.futures import ThreadPoolExecutor
 
           ALLOW_EXPIRED_SSL = False
@@ -29,14 +29,27 @@ jobs:
               "Referer": "https://bpjt.pu.go.id/"
           }
 
-          def fetch_bytes(url, max_bytes=None, timeout=7):
-              req = urllib.request.Request(url, headers=headers)
-              with urllib.request.urlopen(req, context=ctx, timeout=timeout) as resp:
-                  if resp.status != 200:
-                      return b""
-                  return resp.read(max_bytes) if max_bytes else resp.read()
+          def fetch_bytes(url, max_bytes=None, timeout=7, retries=1):
+              last = None
+              for i in range(retries):
+                  try:
+                      req = urllib.request.Request(url, headers=headers)
+                      with urllib.request.urlopen(req, context=ctx, timeout=timeout) as resp:
+                          if resp.status != 200:
+                              return b""
+                          return resp.read(max_bytes) if max_bytes else resp.read()
+                  except Exception as e:
+                      last = e
+                      print(f"Percobaan {i+1}/{retries} gagal: {url} -> {e}")
+                      if i < retries - 1:
+                          time.sleep(5)
+              raise last
 
-          html = fetch_bytes("https://bpjt.pu.go.id/cctv/", timeout=20).decode("utf-8", errors="ignore")
+          try:
+              html = fetch_bytes("https://bpjt.pu.go.id/cctv/", timeout=30, retries=3).decode("utf-8", errors="ignore")
+          except Exception as e:
+              print(f"Halaman BPJT tidak bisa dibuka dari GitHub ({e}). File lama dipertahankan.")
+              raise SystemExit(0)
           html = html.replace("\\/", "/")
 
           raw_objs = re.findall(r'\{[^{}]*streamhls[^{}]*\}', html)
