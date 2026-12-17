@@ -847,3 +847,14 @@ https://streaming.live365.com/a92114
 https://listen.181fm.com/181-hardrock_128k.mp3
 #EXTINF:-1 tvg-logo="https://static.mytuner.mobi/media/tvos_radios/248/tiktok-hits.08ab6d31.png" group-title="Radio Musik & Genre (Internasional)",TikTok Hits
 https://tiktokhits.funstream.net/listen/tiktokhits/radio.aac
+#EXTM3U
+#EXTINF:-1 group-title="Radio Jawa Timur - Tapal Kuda",KISS FM Jember 96.2 FM
+https://i.klikhost.com/8894/;stream.aac?1737215476182
+#EXTINF:-1 group-title="Radio Jawa Timur - Tapal Kuda",Prosalina FM Jember 101.3 FM
+https://i.klikhost.com/8618/stream?1708788698312
+#EXTINF:-1 group-title="Radio Jawa Timur - Tapal Kuda",RRI Pro 1 Jember 95.4 FM
+https://stream-node2.rri.co.id/streaming/40/9340/rrijemberpro1.mp3
+#EXTINF:-1 group-title="Radio Jawa Timur - Tapal Kuda",RRI Pro 2 Jember
+https://stream-node2.rri.co.id/streaming/40/9340/rrijemberpro2.mp3
+#EXTINF:-1 group-title="Radio Jawa Timur - Tapal Kuda",Citra FM Bondowoso 93.5 FM
+https://stream.rcast.net/69714
