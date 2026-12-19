@@ -43,18 +43,14 @@ https://jmlive.jasamarga.com/hls/43/bb6eb028-473c-4b2b-9fbf-a1739d4990e1/index.m
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
 https://cctv.waskitabumiwira.com/LiveApp/streams/847256887139548671784810.m3u8
-#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pemalang-Batang
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
-https://live.pbtr.co.id:5443/LiveApp/streams/0307.m3u8
-#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pemalang-Batang
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
-https://live.pbtr.co.id:5443/LiveApp/streams/0344.m3u8
 #EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
 https://pptrlive.co.id/memfs/be9eccdf-8b43-4efa-b713-4833e9b2ba63.m3u8
+#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
+https://pptrlive.co.id/memfs/3e7878d0-d138-4739-994f-9c1f9a280f2f.m3u8
 #EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
@@ -75,6 +71,10 @@ https://pptrlive.co.id/memfs/c89cbb5a-4172-4f4c-bdbd-a103d68e1ab3.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
 https://pptrlive.co.id/memfs/0ddf763e-ec6d-42f9-b0d8-eee6c0706d23.m3u8
+#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
+https://pptrlive.co.id/memfs/c383635b-9bce-4afc-8fbd-51bf7b8485fe.m3u8
 #EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
