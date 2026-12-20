@@ -43,6 +43,10 @@ https://jmlive.jasamarga.com/hls/43/bb6eb028-473c-4b2b-9fbf-a1739d4990e1/index.m
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
 https://cctv.waskitabumiwira.com/LiveApp/streams/847256887139548671784810.m3u8
+#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pemalang-Batang
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
+https://live.pbtr.co.id:5443/LiveApp/streams/sspmlb.m3u8
 #EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
