@@ -55,10 +55,6 @@ https://live.pbtr.co.id:5443/LiveApp/streams/0307.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
 https://live.pbtr.co.id:5443/LiveApp/streams/0344.m3u8
-#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pemalang-Batang
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
-https://live.pbtr.co.id:5443/LiveApp/streams/0333.m3u8
 #EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
@@ -66,11 +62,35 @@ https://pptrlive.co.id/memfs/be9eccdf-8b43-4efa-b713-4833e9b2ba63.m3u8
 #EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
+https://pptrlive.co.id/memfs/3e7878d0-d138-4739-994f-9c1f9a280f2f.m3u8
+#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
+https://pptrlive.co.id/memfs/4ead0cd9-1f7b-4020-a8b5-02e9357cf7cf.m3u8
+#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
 https://pptrlive.co.id/memfs/5e34210d-1260-47ef-a56a-65465c5065ae.m3u8
 #EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
+https://pptrlive.co.id/memfs/04fccbae-9259-4428-85e3-62deea874e95.m3u8
+#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
+https://pptrlive.co.id/memfs/c89cbb5a-4172-4f4c-bdbd-a103d68e1ab3.m3u8
+#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
+https://pptrlive.co.id/memfs/0ddf763e-ec6d-42f9-b0d8-eee6c0706d23.m3u8
+#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
 https://pptrlive.co.id/memfs/c383635b-9bce-4afc-8fbd-51bf7b8485fe.m3u8
+#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
+https://pptrlive.co.id/memfs/ca42777e-6629-4dcf-a419-ca3dc4d299ef.m3u8
 #EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
@@ -82,7 +102,23 @@ https://pptrlive.co.id/memfs/deab9067-a35a-4c40-9245-fc60c24a47b8.m3u8
 #EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
+https://pptrlive.co.id/memfs/c06197b1-c3ca-4677-a5c3-67bc90cb9591.m3u8
+#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
 https://pptrlive.co.id/memfs/a730a136-4d68-4e54-bed5-0de76014d272.m3u8
+#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
+https://pptrlive.co.id/memfs/6db8b404-624c-4041-9888-3dadf85b4f51.m3u8
+#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
+https://pptrlive.co.id/memfs/be49f2cd-535e-49a1-89e7-99b80a97f683.m3u8
+#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
+https://pptrlive.co.id/memfs/fe188de6-b336-4807-ace1-79f9d4ece915.m3u8
 #EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
@@ -90,7 +126,27 @@ https://pptrlive.co.id/memfs/db727a06-dbbc-4124-aa8f-b0cc6bc5ca9f.m3u8
 #EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
+https://pptrlive.co.id/memfs/d7277184-e582-4b9d-bf0c-262bd7e7f023.m3u8
+#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
+https://pptrlive.co.id/memfs/e20e7a2a-c748-4e1e-80ce-445cdbe8d408.m3u8
+#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
+https://pptrlive.co.id/memfs/f7cce244-a03c-446d-89a4-07a5b0ae1719.m3u8
+#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
 https://pptrlive.co.id/memfs/d779afed-62ef-4d56-93cd-7c1584ed3ca4.m3u8
+#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
+https://pptrlive.co.id/memfs/b7ae9046-2811-48be-92f6-773e5a5f5944.m3u8
+#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
+https://pptrlive.co.id/memfs/f0a96354-8aed-41b0-a3cd-441029a47090.m3u8
 #EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
@@ -110,11 +166,47 @@ https://pptrlive.co.id/memfs/5fcfef2c-d320-4892-9a4f-d2c29a21362c.m3u8
 #EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
+https://pptrlive.co.id/memfs/73dfe3c1-4366-49b0-8894-395c1586c889.m3u8
+#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
 https://pptrlive.co.id/memfs/65840a9f-a272-4cd7-bf77-eedb457c27e6.m3u8
 #EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
+https://pptrlive.co.id/memfs/b1c16b5e-59f7-43f1-bc6a-fe756d46736f.m3u8
+#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
+https://pptrlive.co.id/memfs/f7c19e43-e23a-40b0-8961-adbd24070db4.m3u8
+#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
+https://pptrlive.co.id/memfs/2b49bdea-4115-4645-a9cb-ec27c14f2495.m3u8
+#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
 https://pptrlive.co.id/memfs/fa122671-2b5a-4156-87bb-9bc2742bb281.m3u8
+#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
+https://pptrlive.co.id/memfs/d60147d5-5b77-400c-9776-03e7febd6ab5.m3u8
+#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
+https://pptrlive.co.id/memfs/f291992a-5818-478f-a9ff-ee35bace1a36.m3u8
+#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
+https://pptrlive.co.id/memfs/b0ebbe6a-1173-4a44-9625-97844400e8a2.m3u8
+#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
+https://pptrlive.co.id/memfs/38232800-c4f2-4cef-99fa-edde1ce04c4c.m3u8
+#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
+https://pptrlive.co.id/memfs/2489b488-da4c-45cb-922f-215c8b01ace0.m3u8
 #EXTINF:-1 group-title="CCTV Tol Jawa Timur",Simpang Susun Waru - Bandara Juanda
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
