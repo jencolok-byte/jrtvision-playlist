@@ -47,14 +47,6 @@ https://cctv.waskitabumiwira.com/LiveApp/streams/847256887139548671784810.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
 https://live.pbtr.co.id:5443/LiveApp/streams/sspmlb.m3u8
-#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pemalang-Batang
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
-https://live.pbtr.co.id:5443/LiveApp/streams/0307.m3u8
-#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pemalang-Batang
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
-https://live.pbtr.co.id:5443/LiveApp/streams/0344.m3u8
 #EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
@@ -186,7 +178,23 @@ https://pptrlive.co.id/memfs/2b49bdea-4115-4645-a9cb-ec27c14f2495.m3u8
 #EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
+https://pptrlive.co.id/memfs/fa122671-2b5a-4156-87bb-9bc2742bb281.m3u8
+#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
+https://pptrlive.co.id/memfs/d60147d5-5b77-400c-9776-03e7febd6ab5.m3u8
+#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
 https://pptrlive.co.id/memfs/f291992a-5818-478f-a9ff-ee35bace1a36.m3u8
+#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
+https://pptrlive.co.id/memfs/b0ebbe6a-1173-4a44-9625-97844400e8a2.m3u8
+#EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
+https://pptrlive.co.id/memfs/38232800-c4f2-4cef-99fa-edde1ce04c4c.m3u8
 #EXTINF:-1 group-title="CCTV Tol Jawa Timur",Pejagan-Pemalang
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://bpjt.pu.go.id/
